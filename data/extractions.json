@@ -1648,5 +1648,118 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
     "saved_at": "2026-11-29T06:07:57+08:00"
+  },
+  {
+    "cik": "789933",
+    "company": "NACCO INDUSTRIES INC",
+    "accession": "0000789933-26-000191",
+    "release_date": "2026-11-30",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "Management expects recurring annual EBITDA of $50 million from its current businesses.",
+        "quote": "Expected recurring Annual EBITDA of $50M from current businesses"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Management expects Environmental Solutions to become profitable in the fourth quarter of 2026 and in 2027.",
+        "quote": "Environmental Solutions Expected to Achieve Profitability in Q4 2026 and in 2027"
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "Slower regulatory approvals have pushed mitigation credit sales into later years.",
+        "quote": "Slower regulatory approvals pushed mitigation credit sales into later years – deferring revenues, not eliminating them"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "Management expects near-term earnings from Minerals and Royalties to moderate.",
+        "quote": "Minerals & Royalties: Near-term earnings expected to moderate"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The presentation stresses dependable recurring cash flow, but calls itself cautious on MLMC and notes delayed mitigation credit sales."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/789933-0000789933-26-000191.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/nacconovember2026investo.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/0000789933-26-000191-index.htm",
+    "saved_at": "2026-12-02T06:07:28+08:00"
+  },
+  {
+    "cik": "1943896",
+    "company": "Rubrik, Inc.",
+    "accession": "0001943896-26-000063",
+    "release_date": "2026-11-30",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 461.514,
+        "unit": "USD millions",
+        "quote": "Total revenue | 461,514"
+      },
+      "operating_income": {
+        "value": -58.409,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (58,409)"
+      },
+      "net_income": {
+        "value": -48.674,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (48,674)"
+      },
+      "diluted_eps": {
+        "value": -0.23,
+        "unit": "USD per share",
+        "quote": "Net loss per share, basic and diluted | $ | (0.23)"
+      }
+    },
+    "guidance": {
+      "text": "Rubrik expects fourth-quarter fiscal 2027 revenue of $456 million to $458 million.",
+      "quote": "Revenue of $456 million to $458 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says Subscription ARR grew 32% while its contribution margin widened by over 600 basis points.",
+        "quote": "Growing Subscription ARR 32% while expanding Subscription ARR contribution margin by over 600 basis points and generating $96 million of free cash flow demonstrates strong growth at scale combined with operating leverage."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CFO says Rubrik is raising its full-year outlook.",
+        "quote": "We are raising our outlook for the full year and look forward to ending the year strong."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the third-quarter results show the company's momentum.",
+        "quote": "Our third quarter results clearly demonstrate Rubrik’s momentum, and we are more confident than ever in the opportunity ahead"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO describe strong growth and momentum, raise the full-year outlook and mention no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1943896-0001943896-26-000063.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
+    "saved_at": "2026-12-02T06:07:28+08:00"
   }
 ]
