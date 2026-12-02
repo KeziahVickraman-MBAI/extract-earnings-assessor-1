@@ -1761,5 +1761,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
     "saved_at": "2026-12-02T06:07:28+08:00"
+  },
+  {
+    "cik": "1835632",
+    "company": "Marvell Technology, Inc.",
+    "accession": "0001104659-26-133339",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 3155.2,
+        "unit": "USD millions",
+        "quote": "Net revenue | $ | 3,155.2"
+      },
+      "operating_income": {
+        "value": 643.9,
+        "unit": "USD millions",
+        "quote": "Operating income | 643.9"
+      },
+      "net_income": {
+        "value": 693.1,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 693.1"
+      },
+      "diluted_eps": {
+        "value": 0.75,
+        "unit": "USD per share",
+        "quote": "Net income per share — diluted | $ | 0.75"
+      }
+    },
+    "guidance": {
+      "text": "Marvell expects net revenue of about $3.900 billion, plus or minus 5%, for the fourth quarter of fiscal 2027.",
+      "quote": "Net revenue is expected to be $3.900 billion +/- 5%."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says third-quarter revenue was a record $3.155 billion, up 52% year on year, with Data Center revenue growth accelerating to 75%.",
+        "quote": "Marvell delivered record third-quarter fiscal 2027 revenue of $3.155 billion, up 52% year over year, driven by continued strong demand across our Data Center portfolio, where revenue growth accelerated to 75% year over year"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO expects revenue growth to accelerate further in the fourth quarter, with Data Center more than doubling year on year.",
+        "quote": "we expect our revenue growth to accelerate further in the fourth fiscal quarter, with our Data Center business more than doubling year over year"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company is again raising its fiscal 2028 revenue outlook.",
+        "quote": "Given this strength, we are again raising our revenue outlook for fiscal 2028 compared with the guidance we provided at our October 6th Investor Day."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO targets combined non-GAAP EPS of over $35 by fiscal 2031 after the Lumentum deal, against a stand-alone target of over $30.",
+        "quote": "By our fiscal year 2031, we are targeting combined company non-GAAP EPS of over $35, meaningfully higher than our stand-alone target of over $30."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of record revenue, exceptionally strong AI bookings, accelerating growth and a raised outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1835632-0001104659-26-133339.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm",
+    "saved_at": "2026-12-03T06:08:44+08:00"
+  },
+  {
+    "cik": "1768267",
+    "company": "Cerence Inc.",
+    "accession": "0001628280-26-076471",
+    "release_date": "2026-12-01",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 62.913,
+        "unit": "USD millions",
+        "quote": "Total revenues 62,913"
+      },
+      "operating_income": {
+        "value": -9.463,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations (9,463)"
+      },
+      "net_income": {
+        "value": 1.973,
+        "unit": "USD millions",
+        "quote": "Net income (loss) $ 1,973"
+      },
+      "diluted_eps": {
+        "value": 0.04,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per share: Basic $ 0.04 $ (0.31) $ — $ (0.43) Diluted $ 0.04"
+      }
+    },
+    "guidance": {
+      "text": "Cerence expects first-quarter fiscal 2027 revenue of $62 million to $66 million.",
+      "quote": "Revenue is expected to be in the range of $62 million to $66 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO expects continued revenue growth, further margin expansion and strong cash generation in fiscal 2027.",
+        "quote": "As we enter fiscal 2027, we expect continued growth in our revenue, further margin expansion and strong cash generation."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO expects full-year GAAP net income of about $23.5 million at the midpoint, against a net loss of $0.1 million in fiscal 2026.",
+        "quote": "At the midpoint of our outlook, we expect to achieve full- year GAAP profitability, with GAAP net income of approximately $23.5 million compared to a net loss of $0.1 million in fiscal 2026"
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CFO expects revenue growth and operating leverage despite lower patent license revenue.",
+        "quote": "we expect continued revenue growth and significant operating leverage, despite a lower forecasted contribution from patent license revenue"
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO calls fiscal 2026 a defining year for the company's transformation into a provider of AI solutions.",
+        "quote": "We believe that fiscal 2026 was a defining year for Cerence AI, as we strengthened the business while accelerating our transformation into a global provider of AI solutions for complex, real-world environments"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO describe a defining year and expect growth, margin expansion and GAAP profitability, noting only lower patent licence revenue."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1768267-0001628280-26-076471.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/cerenceaiq4fy26pressrele.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/0001628280-26-076471-index.htm",
+    "saved_at": "2026-12-03T06:08:44+08:00"
   }
 ]
