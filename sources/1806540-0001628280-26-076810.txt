@@ -1,0 +1,84 @@
+Company: Lycia Therapeutics, Inc. (CIK 1806540)
+Accession: 0001628280-26-076810
+Results released: 2026-12-02
+Press release: https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/lyciaex991.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/0001628280-26-076810-index.htm
+Saved: 2026-12-04T06:08:32+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 lyciaex991.htm EX-99.1
+Lycia Therapeutics Reports Third Quarter 2026 Financial Results and Recent Highlights
+Initial Phase 1 data for LCA-0061 showed 96% mean maximum IgE reduction from baseline after a single 70 mg dose; additional data in healthy participants with elevated IgE and food allergy patients expected in 2027
+LCA-0321 Phase 1 trial ongoing in participants with Graves’ disease; initial data expected in 2027
+Upsized IPO in October 2026 raised $365.2 million in gross proceeds, providing expected cash runway into 2030
+Appointed Amy Burroughs, Susan Dillon, Ph.D. and Jane Pritchett Henderson to the board of directors, adding further strategic and operational expertise as Lycia advances its deep LYTAC portfolio
+SOUTH SAN FRANCISCO, Calif., Dec. 2, 2026 (GLOBE NEWSWIRE) –– Lycia Therapeutics, Inc. (Nasdaq: LYCA), a clinical-stage biotechnology company focused on the discovery and development of novel therapeutics designed to degrade disease-causing extracellular proteins, with an initial focus on addressing autoimmune, inflammatory and allergic diseases, today reported its financial results for the third quarter ended September 30, 2026, highlighting recent progress and business updates.
+“We achieved an important milestone with initial Phase 1 data for our IgE cataLYTAC degrader LCA-0061, which showed a 96% mean maximum reduction in IgE from baseline after a single dose. We believe these data support a differentiated profile from IgE blockers and provide initial human proof-of-mechanism for our LYTAC platform,” said Aetna Wun Trombley, Ph.D., President and Chief Executive Officer of Lycia. “Following the completion of our upsized IPO in October, we look forward to multiple data readouts in 2027. We’re also thrilled to welcome Amy Burroughs, Sue Dillon, and Jane Henderson to our board of directors, who bring deep financial, operating, and drug development experience as we advance toward these milestones. With expected cash runway into 2030, we are well positioned to deliver on these catalysts.”
+Pipeline Accomplishments and Upcoming Milestones
+LCA-0061 for Food Allergy and Other Allergic Diseases
+LCA-0061 is an antibody-small molecule conjugate cataLYTAC degrader designed to target and degrade IgE, a known driver of multiple allergic diseases, including food allergy. Food allergy is estimated to affect more than 33 million people in the United States.
+•Lycia is conducting a Phase 1 clinical trial of LCA-0061 in participants with elevated IgE, including food allergy patients.
+•In October 2026, Lycia reported initial data from the Phase 1 clinical trial of LCA-0061. Preliminary data from the first cohort of healthy atopic participants administered a single 70 mg subcutaneous dose of LCA-0061 showed rapid, deep and sustained reduction in total and free IgE, with no safety signals or dose-limiting toxicities observed. In participants treated with LCA-0061, a mean maximum IgE reduction of 96% from baseline was observed, with a majority of participants remaining greater than 95% reduced from baseline 28 days post-dose.
+•Lycia expects additional data in healthy participants with elevated IgE and food allergy patients in 2027.
+LCA-0062 for Food Allergy and Other Allergic Diseases
+LCA-0062 is a fast-follower, bispecific antibody cataLYTAC degrader designed to target and degrade IgE. Like LCA-0061, it is designed to degrade multiple copies of IgE per cataLYTAC degrader and has the potential to offer additional flexibility in dosing and duration of response.
+•Lycia is currently conducting Investigational New Drug (IND)-enabling activities for LCA-0062 and, if it receives regulatory clearance, intends to initiate a Phase 1 clinical trial and expects initial data in the second half of 2027.
+LCA-0321 for Graves’ Disease
+LCA-0321 is a protein-small molecule conjugate classic LYTAC degrader that is designed to selectively degrade thyrotropin receptor antibodies (TRAbs), the pathogenic drivers of Graves’ disease. Graves’ disease is the most common cause of hyperthyroidism globally and is estimated to affect approximately 3 million adults in the United States.
+•Lycia is conducting a Phase 1 clinical trial of LCA-0321 in participants with Graves’ disease and expects initial data in 2027.
+Recent Corporate Highlights
+•In July 2026, Lycia appointed Jane Pritchett Henderson to its board of directors. Ms. Henderson most recently served as Chief Financial Officer of Apogee Therapeutics through its acquisition by AbbVie. She previously served as Chief Financial Officer of Adagio Therapeutics (now Invivyd), Turnstone Biologics and Voyager Therapeutics and held other biotech executive roles, following nearly two decades in health care investment banking.
+•In October 2026, Lycia completed an upsized IPO, raising approximately $365.2 million in gross proceeds, before deducting underwriting discounts and commissions and other offering expenses, through the sale of 20,286,000 shares at $18.00 per share, including the exercise in full of the underwriters’ option to purchase 2,646,000 additional shares.
+•In December 2026, Lycia appointed Amy Burroughs to its board of directors. Ms. Burroughs most recently served as Chief Executive Officer of Terns Pharmaceuticals through its acquisition by Merck. She previously served as Chief Executive Officer of Cleave Therapeutics and held commercial and strategy leadership roles at Genentech.
+•In December 2026, Lycia appointed Susan Dillon, Ph.D., to its board of directors. Dr. Dillon is co-founder and Chair of Aro Biotherapeutics, where she served as Chief Executive Officer from 2018 to 2025. She previously was Global Therapeutic Area Head, Immunology, at Janssen, where she oversaw the approvals of multiple therapies for immune and inflammatory diseases, including Remicade®, Simponi®, Stelara®, and Tremfya®.
+Third Quarter 2026 Financial Results
+Cash Position: Cash, cash equivalents and marketable securities were $138.2 million as of September 30, 2026, excluding approximately $335.0 million in net proceeds from the IPO completed in October 2026. Based on its current operating plan, Lycia expects that its existing total cash, together with the IPO net proceeds, will be sufficient to fund operations into 2030.
+Collaboration Revenue: No collaboration revenue was recognized for the quarter ended September 30, 2026, compared to $2.5 million for the quarter ended September 30, 2025, under Lycia’s collaboration agreement with Eli Lilly and Company. Lycia completed its performance obligations under that agreement in December 2025.
+Research & Development (R&D) Expenses: R&D expenses were $10.9 million for the quarter ended September 30, 2026, compared to $7.3 million for the quarter ended September 30, 2025. The increase was primarily due to higher manufacturing and IND-enabling costs for LCA-0062.
+General & Administrative (G&A) Expenses: G&A expenses were $2.6 million for the quarter ended September 30, 2026, compared to $1.5 million for the quarter ended September 30, 2025. The increase was primarily due to higher personnel-related costs from increased headcount and higher professional services costs in preparation for becoming a public company.
+Net Loss: Net loss was $12.2 million, or $3.74 per share, for the quarter ended September 30, 2026, compared to $5.2 million, or $1.67 per share, for the quarter ended September 30, 2025.
+About Lycia Therapeutics
+Lycia Therapeutics is a clinical-stage biotechnology company focused on the discovery and development of novel therapeutics designed to degrade disease-causing extracellular proteins, with an initial focus on addressing autoimmune, inflammatory and allergic diseases. The company has advanced its proprietary LYTAC (Lysosomal Targeting Chimera) platform to generate cataLYTACTM degraders, which are designed for repeated catalytic elimination of disease-causing proteins. The company’s lead candidates include LCA-0061, a cataLYTACTM degrader of IgE for food allergy and other allergic diseases, and LCA-0321, a LYTAC degrader designed to selectively deplete the autoantibodies that cause Graves’ disease.
+Lycia, headquartered in South San Francisco, was founded on the transformational work of Nobel laureate Carolyn Bertozzi, Ph.D., professor of chemistry and HHMI investigator at Stanford University.
+For more information, please visit www.lyciatx.com and follow us on LinkedIn.
+Forward Looking Statements
+This press release contains forward-looking statements within the meaning of the “safe harbor” provisions of the Private Securities Litigation Reform Act of 1995. All statements other than statements of historical fact are forward-looking statements, including statements regarding the potential of Lycia’s LYTAC platform and therapeutic candidates; the timing of clinical trials and data readouts for LCA-0061, LCA-0062 and LCA-0321; the timing, nature and outcome of regulatory review and communications related to Lycia’s therapeutic candidates; and the use and adequacy of Lycia’s cash resources. Words such as “anticipate,” “believe,” “could,” “expect,” “intend,” “may,” “plan,” “potential,” “will” and similar expressions are intended to identify forward-looking statements. These statements are based on management’s current expectations and are subject to risks and uncertainties that could cause actual results to differ materially, including risks that preliminary data may not be predictive of final or future results; that clinical trials may be delayed or may not produce favorable results; that regulatory authorities may not clear, or may delay, Lycia’s planned clinical trials; that Lycia may use its capital resources sooner than expected; risks related to general macroeconomic, industry and market conditions, including potential government shutdowns, supply chain disruptions, inflation and changing interest rates, as well as political instability and military hostilities; and other risks described under the heading “Risk Factors” in Lycia’s Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 and other filings with the Securities and Exchange Commission. Forward-looking statements speak only as of the date of this press release, and Lycia undertakes no obligation to update them except as required by law.
+Investor Contact:
+Amy Bachrodt, Lycia Therapeutics
+abachrodt@lyciatx.com
+Media Contact:
+Jennifer Price, The Grace Group
+jenprice@gracegroup.us
+Select Condensed Statements of Operations and Condensed Balance Sheet Data tables to follow.
+Lycia Therapeutics, Inc.
+Select Condensed Financial Information
+(in thousands, except share and per share amounts)
+(unaudited)
+Condensed Statements of Operations
+Three Months Ended | Nine Months Ended
+September 30, | September 30,
+2026 | 2025 | 2026 | 2025
+Collaboration revenue | $ | — | $ | 2,513 | $ | — | $ | 4,819
+Operating expenses:
+Research and development | 10,915 | 7,294 | 28,227 | 33,098
+General and administrative | 2,605 | 1,459 | 6,163 | 4,900
+Restructuring and impairment charges | — | 54 | — | 1,461
+Total operating expenses | 13,520 | 8,807 | 34,390 | 39,459
+Loss from operations | (13,520) | (6,294) | (34,390) | (34,640)
+Other income, net:
+Interest income | 1,390 | 1,085 | 3,088 | 3,888
+Interest expense | (5) | (7) | (17) | (24)
+Other expense, net | (35) | (15) | (47) | (79)
+Total other income, net | 1,350 | 1,063 | 3,024 | 3,785
+Net loss | $ | (12,170) | $ | (5,231) | $ | (31,366) | $ | (30,855)
+Net loss per share attributable to common stockholders, basic and diluted | $ | (3.74) | $ | (1.67) | $ | (9.72) | $ | (9.92)
+Weighted-average shares used in computing net loss per share attributable to common stockholders, basic and diluted | 3,255,086 | 3,134,731 | 3,227,523 | 3,109,262
+Condensed Balance Sheet Data(1)
+September 30, | December 31,
+2026 | 2025
+Cash, cash equivalents and marketable securities | $ | 138,157 | $ | 91,191
+Total assets | 147,498 | 97,215
+Total liabilities | 14,697 | 8,213
+Convertible preferred stock | 277,056 | 202,341
+Total stockholders’ deficit | (144,255) | (113,339)
+(1) The condensed balance sheet data as of September 30, 2026, does not give effect to Lycia’s initial public offering, which closed in October 2026, including the receipt of approximately $335.0 million in net proceeds, after deducting underwriting discounts and commissions and other offering expenses, or the automatic conversion of all outstanding shares of convertible preferred stock into common stock upon the closing of the IPO.

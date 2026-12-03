@@ -1899,5 +1899,127 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/cerenceaiq4fy26pressrele.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/0001628280-26-076471-index.htm",
     "saved_at": "2026-12-03T06:08:44+08:00"
+  },
+  {
+    "cik": "29534",
+    "company": "DOLLAR GENERAL CORP",
+    "accession": "0001104659-26-134075",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-30",
+    "period_label": "quarter ended 30 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 11132.533,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 11,132,533"
+      },
+      "operating_income": {
+        "value": 476.536,
+        "unit": "USD millions",
+        "quote": "Operating profit | 476,536"
+      },
+      "net_income": {
+        "value": 327.951,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 327,951"
+      },
+      "diluted_eps": {
+        "value": 1.49,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 1.49"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2026 the company now expects net sales growth of about 4.1% to 4.3%, against its previous range of 4.0% to 4.3%.",
+      "quote": "Net sales growth in the range of approximately 4.1% to 4.3%, compared to its previous expectation in the range of 4.0% to 4.3%"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the third quarter brought balanced sales performance, double-digit EPS growth and market share gains.",
+        "quote": "We are pleased with our third quarter results, which included balanced topline performance, double-digit EPS growth and continued market share gains across both consumable and non-consumable sales."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says customer traffic grew for a sixth quarter in a row, with a higher average basket size.",
+        "quote": "We also delivered our sixth consecutive quarter of traffic growth, along with a solid increase in average basket size, supported by healthy contributions from our physical stores and digital offerings."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company is confident in its long-term financial framework and strategy.",
+        "quote": "Looking ahead, we are confident in our long-term financial framework and our strategy to create sustainable value for our customers, associates and shareholders."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO is pleased with the quarter, cites double-digit EPS growth and traffic growth, and says the company is confident in its long-term framework."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/29534-0001104659-26-134075.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/0001104659-26-134075-index.htm",
+    "saved_at": "2026-12-04T06:08:32+08:00"
+  },
+  {
+    "cik": "1806540",
+    "company": "Lycia Therapeutics, Inc.",
+    "accession": "0001628280-26-076810",
+    "release_date": "2026-12-02",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": {
+        "value": -13.52,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (13,520)"
+      },
+      "net_income": {
+        "value": -12.17,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (12,170)"
+      },
+      "diluted_eps": {
+        "value": -3.74,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to common stockholders, basic and diluted | $ | (3.74)"
+      }
+    },
+    "guidance": {
+      "text": "The company expects its existing cash and the IPO net proceeds to fund operations into 2030.",
+      "quote": "Based on its current operating plan, Lycia expects that its existing total cash, together with the IPO net proceeds, will be sufficient to fund operations into 2030."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says initial Phase 1 data for LCA-0061 showed a 96% mean maximum IgE reduction after a single dose.",
+        "quote": "We achieved an important milestone with initial Phase 1 data for our IgE cataLYTAC degrader LCA-0061, which showed a 96% mean maximum reduction in IgE from baseline after a single dose."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO expects several data readouts in 2027 after the upsized IPO in October.",
+        "quote": "Following the completion of our upsized IPO in October, we look forward to multiple data readouts in 2027."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says expected cash runway into 2030 positions the company to deliver on its catalysts.",
+        "quote": "With expected cash runway into 2030, we are well positioned to deliver on these catalysts."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the Phase 1 data an important milestone and says the company is well positioned, with cash runway into 2030."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1806540-0001628280-26-076810.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/lyciaex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/0001628280-26-076810-index.htm",
+    "saved_at": "2026-12-04T06:08:32+08:00"
   }
 ]
