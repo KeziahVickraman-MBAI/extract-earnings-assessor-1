@@ -2021,5 +2021,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/lyciaex991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/0001628280-26-076810-index.htm",
     "saved_at": "2026-12-04T06:08:32+08:00"
+  },
+  {
+    "cik": "1005731",
+    "company": "IDT CORP",
+    "accession": "0001437749-26-038838",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 347.639,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 347,639"
+      },
+      "operating_income": {
+        "value": 37.192,
+        "unit": "USD millions",
+        "quote": "Income from operations | 37,192"
+      },
+      "net_income": {
+        "value": 27.716,
+        "unit": "USD millions",
+        "quote": "Net income attributable to IDT Corporation | $ | 27,716"
+      },
+      "diluted_eps": {
+        "value": 1.11,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 1.11"
+      }
+    },
+    "guidance": {
+      "text": "IDT reaffirms its FY2027 outlook of gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results toward the top of those ranges.",
+      "quote": "IDT reaffirms its previously provided growth outlook for FY 2027: consolidated gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results to trend toward the top of their respective ranges."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says IDT had its highest quarterly revenue and fastest revenue growth since fiscal 2022.",
+        "quote": "IDT delivered its highest quarterly revenue – and fastest revenue growth – since fiscal 2022, alongside record gross profit, Adjusted EBITDA and Non-GAAP EPS."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says the results reflect a balance of growth and profitability in the highest-margin segments.",
+        "quote": "The results reflect our ongoing efforts to balance growth and profitability in our highest-margin segments – NRS, BOSS Money and net2phone – while optimizing cash generation from our lower-margin segments."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CEO says net2phone's income from operations rose 31% year over year.",
+        "quote": "net2phone's annualized quarterly revenue exceeded $100 million for the first time this quarter while income from operations increased 31% year over year."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "IDT reaffirms its FY2027 outlook and expects results toward the top of the ranges.",
+        "quote": "IDT reaffirms its previously provided growth outlook for FY 2027: consolidated gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results to trend toward the top of their respective ranges."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO stresses record gross profit and the fastest revenue growth since fiscal 2022, and the outlook is reaffirmed towards the top of its ranges."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1005731-0001437749-26-038838.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/0001437749-26-038838-index.htm",
+    "saved_at": "2026-12-05T06:08:44+08:00"
+  },
+  {
+    "cik": "1642896",
+    "company": "Samsara Inc.",
+    "accession": "0001628280-26-077098",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 541.164,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 541,164"
+      },
+      "operating_income": {
+        "value": 45.183,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 45,183"
+      },
+      "net_income": {
+        "value": 53.81,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 53,810"
+      },
+      "diluted_eps": {
+        "value": 0.09,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per share, diluted | $ | 0.09"
+      }
+    },
+    "guidance": {
+      "text": "Samsara expects total revenue of $547 million to $549 million for Q4 FY2027 and $2.075 billion to $2.077 billion for FY2027.",
+      "quote": "Total revenue | $547 million – $549 million | $2.075 billion – $2.077 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says Samsara reached $2.3 billion in ARR and added a record 24 customers with over $1 million in ARR.",
+        "quote": "We’re at $2.3 billion in ARR, added a record 24 customers with more than $1 million in ARR, and grew Agent Studio usage 13x quarter over quarter."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Q3 revenue was $541.2 million, up 30% year over year.",
+        "quote": "Q3 revenue of $541.2 million, representing 30% year-over-year growth in both actual and constant currency"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "GAAP EPS was $0.09, the fifth consecutive quarter of GAAP profitability.",
+        "quote": "GAAP earnings per share of $0.09, representing the fifth consecutive quarter of GAAP profitability"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the results reflect customer demand, cites record large-customer additions and is excited to keep innovating."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1642896-0001628280-26-077098.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/0001628280-26-077098-index.htm",
+    "saved_at": "2026-12-05T06:08:44+08:00"
   }
 ]
