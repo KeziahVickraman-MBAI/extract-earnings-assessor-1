@@ -7675,5 +7675,142 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-05T06:37:33+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-05-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 5,
+      "total": 6,
+      "failures": [
+        {
+          "name": "PERMIAN BASIN ROYALTY TRUST company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 6,
+      "checked": 6,
+      "rechecks": 4,
+      "confirmed": 4,
+      "mismatch": 0,
+      "cannot_check": 20
+    },
+    "companies": [
+      {
+        "cik": "14707",
+        "company": "CALERES INC",
+        "accession": "0001104659-26-130237",
+        "period_label": "third quarter, preliminary (quarter ended about 31 October 2026)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "319654",
+        "company": "PERMIAN BASIN ROYALTY TRUST",
+        "accession": "0001193125-26-468019",
+        "period_label": "no quarterly results; November 2026 monthly distribution",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1280263",
+        "company": "AMBARELLA INC",
+        "accession": "0001193125-26-475716",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1089063",
+        "company": "DICK'S SPORTING GOODS, INC.",
+        "accession": "0001089063-26-000039",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1005731",
+        "company": "IDT CORP",
+        "accession": "0001437749-26-038838",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1642896",
+        "company": "Samsara Inc.",
+        "accession": "0001628280-26-077098",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      }
+    ],
+    "headline": "Checked 6 extractions: 4 figures confirmed, 0 mismatches, 20 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-05T06:08:44+08:00",
+      "watch_brief": "briefs/2026-12-05-watch.md",
+      "brief_says": 10,
+      "saved_for_run": 10,
+      "match": true
+    },
+    "offline": false
   }
 ]
