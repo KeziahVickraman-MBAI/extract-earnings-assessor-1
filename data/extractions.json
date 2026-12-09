@@ -2326,5 +2326,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
     "saved_at": "2026-12-09T06:07:59+08:00"
+  },
+  {
+    "cik": "1639723",
+    "company": "Navan, Inc.",
+    "accession": "0001628280-26-077939",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 273.474,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 273,474"
+      },
+      "operating_income": {
+        "value": 1.966,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 1,966"
+      },
+      "net_income": {
+        "value": -9.494,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (9,494)"
+      },
+      "diluted_eps": {
+        "value": -0.04,
+        "unit": "USD per share",
+        "quote": "Basic and diluted net loss per share | $ | (0.04)"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, Navan expects total revenue of $237 to $239 million, about 34% growth at the midpoint.",
+      "quote": "Total revenue in the range of $237 - $239 million, representing year-over-year growth of 34% at the midpoint."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says revenue grew 40% in the quarter, with a 19% non-GAAP operating margin and GAAP operating profit for the first time.",
+        "quote": "Q3 demonstrated the strength of our model, with 40% revenue growth, a 19% non-GAAP operating margin and GAAP operating profitability for the first time in Navan’s history"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CFO says the company raised its FY27 outlook and expects mid-30s% revenue growth in FY28 with further non-GAAP margin expansion.",
+        "quote": "These results and the revenue contribution we expect from signed customers support our increased FY27 outlook and our preliminary expectation for mid-30s% revenue growth in FY28, alongside further non-GAAP operating margin expansion."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says new signed GBV in SLG reached a record $4.4 billion over twelve months and PLG revenue roughly doubled again.",
+        "quote": "New signed GBV in SLG reached a record $4.4 billion over the last twelve months, and PLG revenue approximately doubled again."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it a really, really good quarter and the CFO points to record growth, first GAAP operating profit and a raised outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1639723-0001628280-26-077939.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/0001628280-26-077939-index.htm",
+    "saved_at": "2026-12-10T06:07:31+08:00"
+  },
+  {
+    "cik": "56679",
+    "company": "KORN FERRY",
+    "accession": "0000056679-26-000042",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 904.704,
+        "unit": "USD millions",
+        "quote": "Total revenue | 904,704 | 764,622"
+      },
+      "operating_income": {
+        "value": 78.793,
+        "unit": "USD millions",
+        "quote": "Operating income | 78,793 | 93,380"
+      },
+      "net_income": {
+        "value": 43.381,
+        "unit": "USD millions",
+        "quote": "Net income attributable to Korn Ferry | $ | 43,381 | $ | 68,967"
+      },
+      "diluted_eps": {
+        "value": 0.8,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.80 | $ | 1.32"
+      }
+    },
+    "guidance": {
+      "text": "Korn Ferry expects fee revenue for the third quarter of fiscal 2027 of $885 million to $915 million.",
+      "quote": "Q3 FY’27 fee revenue is expected to be in the range of $885 million and $915 million;"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says this is the company's seventh consecutive quarter of growth.",
+        "quote": "Our seventh consecutive quarter of growth is a testament to the company we have built, the strategy we have pursued, and the increasingly diversified business we have become"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Net income attributable to Korn Ferry fell from Q1, mainly because integration and acquisition costs for AMS rose.",
+        "quote": "Net income attributable to Korn Ferry and margin decreased primarily due to an increase in integration/acquisition costs relating to the acquisition of AMS."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the AMS combination creates a differentiated global platform.",
+        "quote": "Our combination with AMS marks another defining moment in this transformation."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO believes the company's breadth and scale position it for an even greater opportunity in the year ahead.",
+        "quote": "As we look to the year ahead, I believe our breadth of capabilities, expanding revenue streams, resilient business model and scale position us to capture an even greater opportunity."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of growth, reinvention and a greater opportunity ahead, and does not dwell on the fall in net income."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/56679-0000056679-26-000042.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/kfy-20261031xex991q2fy27seq.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/0000056679-26-000042-index.htm",
+    "saved_at": "2026-12-10T06:07:31+08:00"
   }
 ]
