@@ -2574,5 +2574,140 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/ex991sif009302026pressrele.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/0001628280-26-078034-index.htm",
     "saved_at": "2026-12-11T06:11:07+08:00"
+  },
+  {
+    "cik": "58361",
+    "company": "LEE ENTERPRISES, Inc",
+    "accession": "0000058361-26-000083",
+    "release_date": "2026-12-10",
+    "period_end": "2026-09-27",
+    "period_label": "quarter ended 27 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 122.958,
+        "unit": "USD millions",
+        "quote": "Total operating revenue | 122,958"
+      },
+      "operating_income": {
+        "value": 8.177,
+        "unit": "USD millions",
+        "quote": "Operating (loss) income | 8,177"
+      },
+      "net_income": {
+        "value": 2.59,
+        "unit": "USD millions",
+        "quote": "Income (loss) attributable to Lee Enterprises, Incorporated | 2,590"
+      },
+      "diluted_eps": {
+        "value": 0.12,
+        "unit": "USD per share",
+        "quote": "Diluted | 0.12"
+      }
+    },
+    "guidance": {
+      "text": "Lee expects Adjusted EBITDA for fiscal 2027 to grow in the low single digits year on year.",
+      "quote": "Adjusted EBITDA(1) | YOY growth in the low single digits(9)"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says Lee made positive net income for a second quarter running and its first full-year net income since 2022.",
+        "quote": "We generated positive net income for the second consecutive quarter and delivered full-year net income of $1.4 million, reflecting our first fiscal year with positive net income since 2022."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says full-year Adjusted EBITDA rose 34% and beat both the initial and the revised outlook.",
+        "quote": "with full-year Adjusted EBITDA increasing 34% over the prior year. This performance exceeded both our initial fiscal year outlook and the revised outlook we issued last quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CEO says digital advertising revenue grew year on year in the fourth quarter.",
+        "quote": "Digital advertising revenue returned to year-over-year growth during the fourth quarter, marking an important step in our digital transformation"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects a second year of Adjusted EBITDA growth, excluding the cyber insurance proceeds of fiscal 2026.",
+        "quote": "We're expecting our second consecutive year of Adjusted EBITDA growth, excluding the impact of the cyber insurance proceeds in fiscal 2026."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO speak of continued progress, positive net income and results above their outlook, and expect further growth."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/58361-0000058361-26-000083.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/lee-2026927xexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/0000058361-26-000083-index.htm",
+    "saved_at": "2026-12-12T06:11:19+08:00"
+  },
+  {
+    "cik": "23197",
+    "company": "COMTECH TELECOMMUNICATIONS CORP /DE/",
+    "accession": "0000023197-26-000134",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 62.729,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 62,729,000"
+      },
+      "operating_income": {
+        "value": -5.834,
+        "unit": "USD millions",
+        "quote": "Operating loss from continuing operations | (5,834,000)"
+      },
+      "net_income": {
+        "value": -14.54,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (14,540,000)"
+      },
+      "diluted_eps": {
+        "value": -0.67,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | (0.67)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "margins",
+        "claim": "The CEO says gross profit rose from 38.2% to 41.8% of net sales and Adjusted EBITDA from $3.8 million to $7.2 million.",
+        "quote": "in the first quarter, we increased gross profit from 38.2% of net sales to 41.8%, Adjusted EBITDA from $3.8 million to $7.2 million"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The President of Allerium says the quarter brought $81.0 million of bookings, a 1.29x book-to-bill ratio and higher funded backlog.",
+        "quote": "Allerium started fiscal 2027 with strong momentum, generating $81.0 million of first quarter bookings and a 1.29x book-to-bill ratio, and increasing funded backlog to approximately $539 million."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO expects the sale of the S&S business to close in January 2027.",
+        "quote": "expect to have all closing conditions satisfied soon to enable a closing of the sale of our S&S business in January 2027"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO sees growth opportunities from new products for long-term customers.",
+        "quote": "Going forward, we see compelling growth opportunities as we are bringing additional innovative products and services to our loyal, long-term customer partnerships"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and the President of Allerium speak of being on track, strong momentum and compelling growth opportunities."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/23197-0000023197-26-000134.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/fy27q1ex991earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/0000023197-26-000134-index.htm",
+    "saved_at": "2026-12-12T06:11:19+08:00"
   }
 ]
