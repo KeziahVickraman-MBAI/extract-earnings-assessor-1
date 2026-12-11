@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-10T17:55:51+08:00",
+  "fetched_at": "2026-12-11T18:51:22+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-09",
-    "end": "2026-12-10",
+    "start": "2026-12-10",
+    "end": "2026-12-11",
     "first_run": false,
     "note": null
   },
@@ -14,87 +14,87 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-10",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-11",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 324 ms"
+      "detail": "HTTP 200, 13 KB in 429 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 132 ms"
+      "detail": "HTTP 200, 148 KB in 103 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 70 ms"
+      "detail": "HTTP 200, 156 KB in 76 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 97 ms"
+      "detail": "HTTP 200, 153 KB in 77 ms"
     },
     {
-      "name": "KEWAUNEE SCIENTIFIC CORP /DE/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/index.json",
+      "name": "LIVE VENTURES Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045742/000143774926039322/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 79 ms"
+      "detail": "HTTP 200, 1 KB in 166 ms"
     },
     {
-      "name": "KEWAUNEE SCIENTIFIC CORP /DE/ filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/0000055529-26-000042-index.htm",
+      "name": "LIVE VENTURES Inc filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045742/000143774926039322/0001437749-26-039322-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 87 ms"
+      "detail": "HTTP 200, 10 KB in 206 ms"
     },
     {
-      "name": "KEWAUNEE SCIENTIFIC CORP /DE/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/prfy27q2earningsrelease.htm",
+      "name": "LIVE VENTURES Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045742/000143774926039322/ex_1043049.htm",
       "ok": true,
-      "detail": "HTTP 200, 189 KB in 127 ms"
+      "detail": "HTTP 200, 212 KB in 70 ms"
     },
     {
-      "name": "SIFCO INDUSTRIES INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/index.json",
+      "name": "COSTCO WHOLESALE CORP /NEW filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 259 ms"
+      "detail": "HTTP 200, 2 KB in 74 ms"
     },
     {
-      "name": "SIFCO INDUSTRIES INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/ex991sif009302026pressrele.htm",
+      "name": "COSTCO WHOLESALE CORP /NEW press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
       "ok": true,
-      "detail": "HTTP 200, 123 KB in 81 ms"
+      "detail": "HTTP 200, 118 KB in 139 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 126 ms"
+      "detail": "HTTP 200, 3,175 KB in 144 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 152 ms"
+      "detail": "HTTP 200, 4,447 KB in 130 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 110 ms"
+      "detail": "HTTP 200, 2,745 KB in 122 ms"
     },
     {
-      "name": "KEWAUNEE SCIENTIFIC CORP /DE/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055529.json",
+      "name": "LIVE VENTURES Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045742.json",
       "ok": true,
-      "detail": "HTTP 200, 2,670 KB in 286 ms"
+      "detail": "HTTP 200, 3,019 KB in 96 ms"
     },
     {
-      "name": "SIFCO INDUSTRIES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000090168.json",
+      "name": "COSTCO WHOLESALE CORP /NEW company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 3,110 KB in 229 ms"
+      "detail": "HTTP 200, 3,613 KB in 124 ms"
     },
     {
       "name": "PERMIAN BASIN ROYALTY TRUST company facts",
@@ -106,7 +106,7 @@
       "name": "IDT CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001005731.json",
       "ok": true,
-      "detail": "HTTP 200, 3,290 KB in 238 ms"
+      "detail": "HTTP 200, 3,334 KB in 126 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -118,35 +118,35 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 100 ms"
+      "detail": "HTTP 200, 2,531 KB in 129 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 142 ms"
+      "detail": "HTTP 200, 3,693 KB in 95 ms"
     },
     {
       "name": "Navan, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639723.json",
       "ok": true,
-      "detail": "HTTP 200, 353 KB in 75 ms"
+      "detail": "HTTP 200, 414 KB in 94 ms"
     },
     {
-      "name": "KORN FERRY company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056679.json",
+      "name": "KEWAUNEE SCIENTIFIC CORP /DE/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055529.json",
       "ok": true,
-      "detail": "HTTP 200, 3,621 KB in 145 ms"
+      "detail": "HTTP 200, 2,670 KB in 227 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000055529.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000056679.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000090168.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000909832.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001005731.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001045742.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001639723.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
@@ -154,10 +154,10 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_55529_000005552926000042_0000055529-26-000042-index.htm",
-    "www.sec.gov_Archives_edgar_data_55529_000005552926000042_index.json",
-    "www.sec.gov_Archives_edgar_data_55529_000005552926000042_prfy27q2earningsrelease.htm",
-    "www.sec.gov_Archives_edgar_data_90168_000162828026078034_ex991sif009302026pressrele.htm",
-    "www.sec.gov_Archives_edgar_data_90168_000162828026078034_index.json"
+    "www.sec.gov_Archives_edgar_data_1045742_000143774926039322_0001437749-26-039322-index.htm",
+    "www.sec.gov_Archives_edgar_data_1045742_000143774926039322_ex_1043049.htm",
+    "www.sec.gov_Archives_edgar_data_1045742_000143774926039322_index.json",
+    "www.sec.gov_Archives_edgar_data_909832_000090983226000181_costex9918-k121026.htm",
+    "www.sec.gov_Archives_edgar_data_909832_000090983226000181_index.json"
   ]
 }
