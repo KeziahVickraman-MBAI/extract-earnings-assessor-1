@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T18:51:22+08:00",
+  "fetched_at": "2026-12-11T19:06:38+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,85 +16,85 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-11",
       "ok": true,
-      "detail": "HTTP 200, 13 KB in 429 ms"
+      "detail": "HTTP 200, 14 KB in 447 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 103 ms"
+      "detail": "HTTP 200, 148 KB in 62 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 76 ms"
+      "detail": "HTTP 200, 156 KB in 37 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 77 ms"
+      "detail": "HTTP 200, 153 KB in 36 ms"
     },
     {
-      "name": "LIVE VENTURES Inc filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045742/000143774926039322/index.json",
+      "name": "LEE ENTERPRISES, Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 166 ms"
+      "detail": "HTTP 200, 4 KB in 51 ms"
     },
     {
-      "name": "LIVE VENTURES Inc filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045742/000143774926039322/0001437749-26-039322-index.htm",
+      "name": "LEE ENTERPRISES, Inc filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/0000058361-26-000083-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 206 ms"
+      "detail": "HTTP 200, 19 KB in 62 ms"
     },
     {
-      "name": "LIVE VENTURES Inc press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045742/000143774926039322/ex_1043049.htm",
+      "name": "LEE ENTERPRISES, Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/lee-2026927xexx991.htm",
       "ok": true,
-      "detail": "HTTP 200, 212 KB in 70 ms"
+      "detail": "HTTP 200, 213 KB in 79 ms"
     },
     {
-      "name": "COSTCO WHOLESALE CORP /NEW filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/index.json",
+      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 74 ms"
+      "detail": "HTTP 200, 1 KB in 38 ms"
     },
     {
-      "name": "COSTCO WHOLESALE CORP /NEW press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/fy27q1ex991earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 118 KB in 139 ms"
+      "detail": "HTTP 200, 307 KB in 55 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 144 ms"
+      "detail": "HTTP 200, 3,175 KB in 321 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 130 ms"
+      "detail": "HTTP 200, 4,447 KB in 84 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 122 ms"
+      "detail": "HTTP 200, 2,745 KB in 71 ms"
     },
     {
-      "name": "LIVE VENTURES Inc company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045742.json",
+      "name": "LEE ENTERPRISES, Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000058361.json",
       "ok": true,
-      "detail": "HTTP 200, 3,019 KB in 96 ms"
+      "detail": "HTTP 200, 3,004 KB in 1092 ms"
     },
     {
-      "name": "COSTCO WHOLESALE CORP /NEW company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000023197.json",
       "ok": true,
-      "detail": "HTTP 200, 3,613 KB in 124 ms"
+      "detail": "HTTP 200, 3,875 KB in 82 ms"
     },
     {
       "name": "PERMIAN BASIN ROYALTY TRUST company facts",
@@ -106,7 +106,7 @@
       "name": "IDT CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001005731.json",
       "ok": true,
-      "detail": "HTTP 200, 3,334 KB in 126 ms"
+      "detail": "HTTP 200, 3,334 KB in 82 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -118,35 +118,35 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 129 ms"
+      "detail": "HTTP 200, 2,531 KB in 1142 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 95 ms"
+      "detail": "HTTP 200, 3,693 KB in 81 ms"
     },
     {
       "name": "Navan, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639723.json",
       "ok": true,
-      "detail": "HTTP 200, 414 KB in 94 ms"
+      "detail": "HTTP 200, 414 KB in 80 ms"
     },
     {
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055529.json",
       "ok": true,
-      "detail": "HTTP 200, 2,670 KB in 227 ms"
+      "detail": "HTTP 200, 2,670 KB in 528 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000023197.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000055529.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000058361.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000909832.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001005731.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001045742.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001639723.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
@@ -154,10 +154,10 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1045742_000143774926039322_0001437749-26-039322-index.htm",
-    "www.sec.gov_Archives_edgar_data_1045742_000143774926039322_ex_1043049.htm",
-    "www.sec.gov_Archives_edgar_data_1045742_000143774926039322_index.json",
-    "www.sec.gov_Archives_edgar_data_909832_000090983226000181_costex9918-k121026.htm",
-    "www.sec.gov_Archives_edgar_data_909832_000090983226000181_index.json"
+    "www.sec.gov_Archives_edgar_data_23197_000002319726000134_fy27q1ex991earningsrelease.htm",
+    "www.sec.gov_Archives_edgar_data_23197_000002319726000134_index.json",
+    "www.sec.gov_Archives_edgar_data_58361_000005836126000083_0000058361-26-000083-index.htm",
+    "www.sec.gov_Archives_edgar_data_58361_000005836126000083_index.json",
+    "www.sec.gov_Archives_edgar_data_58361_000005836126000083_lee-2026927xexx991.htm"
   ]
 }
