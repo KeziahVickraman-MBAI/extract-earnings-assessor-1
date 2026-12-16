@@ -2931,5 +2931,135 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/mays4730371-ex99i.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/0001206774-26-000636-index.htm",
     "saved_at": "2026-12-16T06:11:17+08:00"
+  },
+  {
+    "cik": "1482541",
+    "company": "BNB Standard Corp",
+    "accession": "0001482541-26-000098",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": {
+        "value": 22.1,
+        "unit": "USD millions",
+        "quote": "Net Income: Reported net income of $22.1 million, or $0.42 per basic and diluted share."
+      },
+      "diluted_eps": {
+        "value": 0.42,
+        "unit": "USD per share",
+        "quote": "Net Income: Reported net income of $22.1 million, or $0.42 per basic and diluted share."
+      }
+    },
+    "guidance": {
+      "text": "The company says its near-term priorities are to start staking, drive operational and strategic execution and resolve the pending AMA litigation.",
+      "quote": "the Company’s near-term priorities are focused on commencing staking operations, driving operational and strategic execution and resolving the pending AMA litigation."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "Net income came mainly from an unrealised gain on digital assets, partly offset by a non-cash loss on warrant liabilities.",
+        "quote": "Results were driven primarily by a $60.5 million unrealized gain on digital assets, of which $60.2 million related to BNB, partially offset by a $31.7 million non-cash loss on the change in fair value of warrant liabilities."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Retail and Industry segment revenue fell 2.0% to $7.0 million from $7.1 million a year earlier.",
+        "quote": "Revenue from the Retail and Industry segment was $7.0 million, compared to $7.1 million in the prior-year quarter, a decrease of 2.0%"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Gross profit rose to $2.2 million and gross margin rose to 30.8% from 29.3%.",
+        "quote": "Gross profit was $2.2 million, compared to $2.1 million in the prior-year quarter, and gross margin increased to 30.8% from 29.3%."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The price of BNB fell 36.0% between 31 October and 12 December 2026.",
+        "quote": "On December 12, 2026, the price of BNB was $449.62 at midnight UTC, a decrease of 36.0% from $703.06 at October 31, 2026."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release reports a profit and a higher gross margin, but also a 36.0% fall in the BNB price since quarter end and no Airdrop income."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1482541-0001482541-26-000098.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
+    "saved_at": "2026-12-17T06:11:08+08:00"
+  },
+  {
+    "cik": "72331",
+    "company": "NORDSON CORP",
+    "accession": "0000072331-26-000085",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 848.124,
+        "unit": "USD millions",
+        "quote": "Sales | $ | 848,124 | $ | 751,820"
+      },
+      "operating_income": {
+        "value": 241.473,
+        "unit": "USD millions",
+        "quote": "Operating profit | 241,473 | 214,261"
+      },
+      "net_income": {
+        "value": 180.464,
+        "unit": "USD millions",
+        "quote": "Net Income | $ | 180,464 | $ | 151,634"
+      },
+      "diluted_eps": {
+        "value": 3.22,
+        "unit": "USD per share",
+        "quote": "Diluted earnings | $ | 3.22 | $ | 2.69"
+      }
+    },
+    "guidance": {
+      "text": "Nordson expects fiscal 2027 sales of $3,245 to $3,365 million.",
+      "quote": "we expect to deliver sales in the range of $3,245 to $3,365 million in fiscal 2027."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says each of the three segments had record quarterly sales, and sales and adjusted earnings were at the high end of guidance.",
+        "quote": "Our team delivered a strong finish to fiscal 2026, with record quarterly sales in each of our three segments and sales and adjusted earnings at the high end of our latest guidance ranges."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Quarterly sales were a record $848 million, up 13% organically from $752 million.",
+        "quote": "Sales were a quarterly record of $848 million, up 13% organically compared to the prior year’s fourth quarter sales of $752 million."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CEO says fiscal 2026 brought record sales while keeping best-in-class EBITDA margins.",
+        "quote": "Fiscal 2026 was another strong year for Nordson, with record sales while maintaining our best-in-class EBITDA margins."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the environment can be dynamic but the company is well placed for another year of strong, profitable growth.",
+        "quote": "While the macroeconomic and geopolitical environment can be dynamic as we look forward, our teams continue to stay close to our customers and execute with discipline."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of a strong finish, record sales and confidence in another year of strong, profitable growth, noting only a dynamic environment."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/72331-0000072331-26-000085.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm",
+    "saved_at": "2026-12-17T06:11:08+08:00"
   }
 ]
