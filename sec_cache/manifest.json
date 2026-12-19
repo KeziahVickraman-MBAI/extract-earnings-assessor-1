@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T07:49:33+08:00",
+  "fetched_at": "2026-12-20T07:58:37+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,73 +16,73 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-19",
       "ok": true,
-      "detail": "HTTP 200, 32 KB in 397 ms"
+      "detail": "HTTP 200, 32 KB in 311 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 127 ms"
+      "detail": "HTTP 200, 148 KB in 122 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 68 ms"
+      "detail": "HTTP 200, 156 KB in 20 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 50 ms"
+      "detail": "HTTP 200, 153 KB in 19 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 104 ms"
+      "detail": "HTTP 200, 1 KB in 65 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX press release",
       "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/tm2632275d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 82 ms"
+      "detail": "HTTP 200, 7 KB in 33 ms"
     },
     {
       "name": "Accenture plc filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 171 ms"
+      "detail": "HTTP 200, 2 KB in 26 ms"
     },
     {
       "name": "Accenture plc filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 77 ms"
+      "detail": "HTTP 200, 11 KB in 63 ms"
     },
     {
       "name": "Accenture plc press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
       "ok": true,
-      "detail": "HTTP 200, 366 KB in 222 ms"
+      "detail": "HTTP 200, 366 KB in 101 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 134 ms"
+      "detail": "HTTP 200, 3,175 KB in 38 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 188 ms"
+      "detail": "HTTP 200, 4,447 KB in 30 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 139 ms"
+      "detail": "HTTP 200, 2,745 KB in 37 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -94,7 +94,7 @@
       "name": "Accenture plc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json",
       "ok": true,
-      "detail": "HTTP 200, 4,444 KB in 160 ms"
+      "detail": "HTTP 200, 4,444 KB in 439 ms"
     },
     {
       "name": "PERMIAN BASIN ROYALTY TRUST company facts",
@@ -112,19 +112,19 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 151 ms"
+      "detail": "HTTP 200, 2,531 KB in 188 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,766 KB in 465 ms"
+      "detail": "HTTP 200, 3,766 KB in 306 ms"
     },
     {
       "name": "NORDSON CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json",
       "ok": true,
-      "detail": "HTTP 200, 3,300 KB in 182 ms"
+      "detail": "HTTP 200, 3,300 KB in 462 ms"
     }
   ],
   "files": [
