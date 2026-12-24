@@ -58126,5 +58126,421 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-12-24T06:37:33+08:00"
+  },
+  {
+    "accession": "0001193125-26-487939",
+    "cik": "710752",
+    "company": "SABINE ROYALTY TRUST",
+    "period_end": "2026-11-30",
+    "period_label": "no quarterly results; December 2026 monthly distribution",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty: a monthly distribution notice gives no quarterly results."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty: a monthly distribution notice gives no quarterly results."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty: a monthly distribution notice gives no quarterly results."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty: a monthly distribution notice gives no quarterly results."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure is wrong: the watcher did not pass off the monthly distribution of $0.423940 per unit as quarterly EPS, and both claim quotes are in the release. There is no quarterly figure to check."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "The notice gives no quarterly figures and no guidance, so the four empty figures are not a fault."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The label says plainly that there are no quarterly results, and the claims say why the distribution rose. The distribution per unit, $0.423940, is not in the extract's figures, so the analyst must open the release for it."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release's table: gas volumes 1,163,835 vs 1,030,611 Mcf, gas price $3.22 vs $2.59 and oil price $84.82 vs $82.57 all rose on the prior month; oil volumes fell, 46,815 vs 49,139 bbls."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The $548,000 and $457,000 appear only in the Trustee's own sentence. No table in the release and no fundamentals row tests them."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Tested on the release: gas volumes and both prices rose on the prior month, but oil volumes fell (46,815 vs 49,139 bbls) and Ad Valorem deductions were above a year ago ($548,000 vs $457,000)."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The Trustee says the distribution is higher than last month mainly because of more gas production and higher oil and gas prices, slightly offset by lower oil volumes.",
+        "quote": "This month’s distribution is higher than the previous month’s primarily due to an increase in natural gas production along with higher oil and natural gas pricing, slightly offset by lower oil volumes.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The Trustee says about $548,000 of 2026 Ad Valorem taxes were deducted this month, against $457,000 at the same time last year.",
+        "quote": "Approximately $548,000 for 2026 Ad Valorem taxes were deducted from this month’s distribution as compared to $457,000 this time last year.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The Trustee reports a higher distribution from more gas and higher prices, but also notes lower oil volumes and higher Ad Valorem tax deductions."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-25T06:37:44+08:00"
+  },
+  {
+    "accession": "0000066382-26-000180",
+    "cik": "66382",
+    "company": "MILLERKNOLL, INC.",
+    "period_end": "2026-11-28",
+    "period_label": "quarter ended 28 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release and holds 940.1, but the SEC's filed figures could not be read today, so there is no 10-Q figure to compare."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release and holds 46.0, but the SEC's filed figures could not be read today, so there is no 10-Q figure to compare."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release and holds 21.0, but the SEC's filed figures could not be read today, so there is no 10-Q figure to compare."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release and holds $0.30, but the SEC's filed figures could not be read today, so there is no 10-Q figure to compare."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Scored on the quotes, as no filed figure could be read today: all four are in the release and hold 940.1, 46.0, 21.0 and $0.30, from the second-quarter column. The 10-Q check is still to come."
+      },
+      "S2": {
+        "score": 4,
+        "reason": "All four figures and the cut in full-year sales guidance are there. One point off: the guidance leaves out the cut in adjusted EPS, to $1.65-1.85 from $1.85-2.15, and the third-quarter outlook."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The figures can be used as they stand, and the guidance cut is shown with the old range. The analyst must open the release for the adjusted EPS guidance, and for the adjusted EPS of 0.43 beside the reported 0.30."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "940.1 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "46 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "21 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "0.30 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Release tables: sales fell 1.6% on a year ago (940.1 vs 955.2 million), and full-year sales guidance was cut to $3.76-3.86 billion from $3.88-4.03 billion. The second-quarter forecast is not in the release, so the size of the miss is untested."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The second-quarter guidance range is not in the release. Its tables show operating expenses down 3.4% (312.6 vs 323.7 million), reported EPS down 14.3% (0.30 vs 0.35) and adjusted EPS flat at 0.43."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Release table: gross margin was 38.1% against 39.0% a year ago, and adjusted gross margin 38.2% against 39.0%, so falls of 90 and 80 basis points. Sales fell 1.6%. The split between causes is not in the tables."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "No table shows the $20 million saving. Adjusted operating expenses fell to 301.0 from 316.3 million on a year ago, but the third-quarter outlook is higher, at $310 to $320 million."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Balanced fits the release's tables: on a year ago sales fell 1.6%, operating earnings 5.2% (46.0 vs 48.5 million) and net earnings 13.2% (21.0 vs 24.2 million), while adjusted EPS was flat at 0.43 and orders rose 0.4%."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 940.1,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 46.0,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 21.0,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.3,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 4.893096479097968,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 2.2338049143708116,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says second quarter sales missed the company's expectations because economic uncertainty weighed on demand.",
+        "quote": "Second quarter sales were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says earnings per share met the low end of the guidance range, helped by cost control.",
+        "quote": "Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Gross margin fell, mainly because of cost inflation and lower sales, partly offset by pricing.",
+        "quote": "Gross margin decreased 90 basis points and adjusted gross margin* decreased 80 basis points, primarily from inflationary cost pressure and deleverage from lower sales, partially offset by price realization",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CEO expects recent actions to save about $20 million a year, and says the second-half outlook reflects this.",
+        "quote": "recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO says sales were below expectations and demand was weighed down, but is confident of emerging with strength and momentum."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-25T06:37:44+08:00"
   }
 ]
