@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T09:03:04+08:00",
+  "fetched_at": "2026-12-26T09:40:20+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,79 +16,79 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-25",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 751 ms"
+      "detail": "HTTP 200, 16 KB in 1266 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 26 ms"
+      "detail": "HTTP 200, 148 KB in 132 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 18 ms"
+      "detail": "HTTP 200, 156 KB in 134 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 17 ms"
+      "detail": "HTTP 200, 153 KB in 127 ms"
     },
     {
       "name": "Citius Pharmaceuticals, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 29 ms"
+      "detail": "HTTP 200, 1 KB in 72 ms"
     },
     {
       "name": "Citius Pharmaceuticals, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/ea031640501ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 106 KB in 50 ms"
+      "detail": "HTTP 200, 106 KB in 90 ms"
     },
     {
       "name": "PAYCHEX INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 53 ms"
+      "detail": "HTTP 200, 1 KB in 42 ms"
     },
     {
       "name": "PAYCHEX INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 909 KB in 40 ms"
+      "detail": "HTTP 200, 909 KB in 147 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 78 ms"
+      "detail": "HTTP 200, 3,175 KB in 129 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 58 ms"
+      "detail": "HTTP 200, 4,447 KB in 141 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 22 ms"
+      "detail": "HTTP 200, 2,745 KB in 119 ms"
     },
     {
       "name": "Citius Pharmaceuticals, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506251.json",
       "ok": true,
-      "detail": "HTTP 200, 1,617 KB in 20 ms"
+      "detail": "HTTP 200, 1,617 KB in 106 ms"
     },
     {
       "name": "PAYCHEX INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723531.json",
       "ok": true,
-      "detail": "HTTP 200, 3,465 KB in 22 ms"
+      "detail": "HTTP 200, 3,465 KB in 213 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -100,7 +100,7 @@
       "name": "MILLERKNOLL, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066382.json",
       "ok": true,
-      "detail": "HTTP 200, 3,840 KB in 336 ms"
+      "detail": "HTTP 200, 3,840 KB in 191 ms"
     }
   ],
   "files": [
