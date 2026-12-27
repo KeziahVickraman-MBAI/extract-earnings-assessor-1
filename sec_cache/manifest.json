@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T08:33:58+08:00",
+  "fetched_at": "2026-12-27T09:00:00+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,85 +16,85 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-26",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 920 ms"
+      "detail": "HTTP 200, 16 KB in 1106 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 35 ms"
+      "detail": "HTTP 200, 148 KB in 200 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 21 ms"
+      "detail": "HTTP 200, 156 KB in 142 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 23 ms"
+      "detail": "HTTP 200, 153 KB in 57 ms"
     },
     {
       "name": "Serapha Bio, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 97 ms"
+      "detail": "HTTP 200, 2 KB in 246 ms"
     },
     {
       "name": "Serapha Bio, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 14 KB in 150 ms"
+      "detail": "HTTP 200, 14 KB in 84 ms"
     },
     {
       "name": "DAILY JOURNAL CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 71 ms"
+      "detail": "HTTP 200, 1 KB in 185 ms"
     },
     {
       "name": "DAILY JOURNAL CORP filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 110 ms"
+      "detail": "HTTP 200, 10 KB in 206 ms"
     },
     {
       "name": "DAILY JOURNAL CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm",
       "ok": true,
-      "detail": "HTTP 200, 184 KB in 208 ms"
+      "detail": "HTTP 200, 184 KB in 171 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 39 ms"
+      "detail": "HTTP 200, 3,175 KB in 102 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 32 ms"
+      "detail": "HTTP 200, 4,447 KB in 198 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 28 ms"
+      "detail": "HTTP 200, 2,745 KB in 73 ms"
     },
     {
       "name": "Serapha Bio, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001782303.json",
       "ok": true,
-      "detail": "HTTP 200, 575 KB in 189 ms"
+      "detail": "HTTP 200, 575 KB in 231 ms"
     },
     {
       "name": "DAILY JOURNAL CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000783412.json",
       "ok": true,
-      "detail": "HTTP 200, 2,138 KB in 198 ms"
+      "detail": "HTTP 200, 2,138 KB in 283 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -106,7 +106,7 @@
       "name": "MILLERKNOLL, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066382.json",
       "ok": true,
-      "detail": "HTTP 200, 3,840 KB in 679 ms"
+      "detail": "HTTP 200, 3,840 KB in 345 ms"
     }
   ],
   "files": [
