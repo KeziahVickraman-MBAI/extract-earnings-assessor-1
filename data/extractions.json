@@ -3192,5 +3192,124 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/0000066382-26-000180-index.htm",
     "saved_at": "2026-12-23T06:11:21+08:00"
+  },
+  {
+    "cik": "723531",
+    "company": "PAYCHEX INC",
+    "accession": "0000723531-26-000011",
+    "release_date": "2026-12-22",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 1626.0,
+        "unit": "USD millions",
+        "quote": "Total revenue | $ | 1,626.0"
+      },
+      "operating_income": {
+        "value": 573.8,
+        "unit": "USD millions",
+        "quote": "Operating income | $ | 573.8"
+      },
+      "net_income": {
+        "value": 401.1,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 401.1"
+      },
+      "diluted_eps": {
+        "value": 1.13,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 1.13"
+      }
+    },
+    "guidance": {
+      "text": "Paychex expects total revenue growth of 5% to 6% in fiscal 2027, with no change from its earlier outlook.",
+      "quote": "Total revenue growth | 5% to 6% | No change"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Total revenue rose 4% to $1.6 billion, with growth held back by nonrecurring gains in the prior-year period.",
+        "quote": "Total revenue increased 4% to $1.6 billion. Growth was moderated by a nonrecurring revenue synergy and investment portfolio gains realized in the prior-year period, which resulted in a headwind of approximately 150 basis points."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Operating income was about flat, while adjusted operating income grew 1%.",
+        "quote": "Operating income remained relatively flat at $573.8 million, and adjusted operating income grew 1% to $656.9 million."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Operating margin was 35.3%, compared with 36.7% a year earlier.",
+        "quote": "Operating margin was 35.3% compared to 36.7%"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says strength in PEO led the company to raise its fiscal 2027 outlook for that category.",
+        "quote": "Continued strength in PEO, our highest lifetime value solution, gave us the confidence to raise our fiscal 2027 outlook for that category."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of \"continued strength\", \"steady normalized growth\" and \"solid progress\", and mentions prior-year headwinds only briefly."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/723531-0000723531-26-000011.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/0000723531-26-000011-index.htm",
+    "saved_at": "2026-12-30T06:11:13+08:00"
+  },
+  {
+    "cik": "1851484",
+    "company": "CITIUS ONCOLOGY, INC.",
+    "accession": "0001213900-26-132617",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says LYMPHIR generated $9.2 million in revenue in less than one full year on the market.",
+        "quote": "Available beginning December 2025, LYMPHIR generated $9.2 million in revenue in less than one full year on the market."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says wholesalers bought more LYMPHIR in October and November than in the whole fiscal fourth quarter.",
+        "quote": "Orders have increased since the team was deployed in August, and wholesalers purchased more LYMPHIR in October and November than in the entire fiscal fourth quarter of 2026."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The net loss for the fiscal year was $52.8 million, compared with $24.8 million the year before.",
+        "quote": "Net loss of $52.8 million, or $(0.52) per share, for the year ended September 30, 2026, compared to a net loss of $24.8 million, or $(0.34) per share, for the year ended September 30, 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects its available funds to cover operations through March 2027.",
+        "quote": "Available funds, together with funding from Citius Pharma and after giving effect to the December 2026 financings, are expected to be sufficient to fund operations through March 2027"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says fiscal 2026 established the company as a commercial company, that orders have increased and that \"momentum continues\"."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1851484-0001213900-26-132617.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/ea031640401ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm",
+    "saved_at": "2026-12-30T06:11:13+08:00"
   }
 ]
